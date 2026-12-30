@@ -27,20 +27,20 @@ def run_web():
 # 2. CONFIGURACIÓN DE TRUE SENSI (REEMPLAZA CON TUS IDs REALES)
 # ==============================================================================
 # IDs de canales (int)
-CANAL_BIENVENIDA_ID = 0  # #⚡・bienvenida-inicio
-CANAL_REGLAS_ID = 0  # #📋・reglas
-CANAL_CATALOGO_ID = 0  # #🛒・catálogo-completo
-CANAL_ENVIOS_ID = 0  # #📦・envíos-y-estado
-CANAL_LOGS_TICKETS_ID = 0  # #📜・logs-tickets
-CATEGORIA_TICKETS_ID = 0  # Categoría donde se crearán los canales de tickets
+CANAL_BIENVENIDA_ID = 1587691336767774731  # #⚡・bienvenida-inicio
+CANAL_REGLAS_ID = 1587691396922613810  # #📋・reglas
+CANAL_CATALOGO_ID = 1587691547800113233  # #🛒・catálogo-completo
+CANAL_ENVIOS_ID = 1587691629358354593  # #📦・envíos-y-estado
+CANAL_LOGS_TICKETS_ID = 1587692149506441277  # #📜・logs-tickets
+CATEGORIA_TICKETS_ID = 1587691668151472199  # Categoría donde se crearán los canales de tickets
 
 # IDs de roles (int)
-ROL_MIEMBRO_ID = 0  # Comunidad / Miembro
-ROL_CLIENTE_VERIFICADO_ID = 0  # Cliente Verificado
-ROL_STAFF_SOPORTE_ID = 0  # Staff / Soporte
+ROL_MIEMBRO_ID = 1587698819108442313  # Comunidad / Miembro
+ROL_CLIENTE_VERIFICADO_ID = 1587698655849095283  # Cliente Verificado
+ROL_STAFF_SOPORTE_ID = 1587698579768741978  # Staff / Soporte
 
 # Opcional: pon el ID de tu servidor para que los comandos /slash aparezcan al instante
-GUILD_ID = 0
+GUILD_ID = 1580101964916723805
 
 
 # ==============================================================================
